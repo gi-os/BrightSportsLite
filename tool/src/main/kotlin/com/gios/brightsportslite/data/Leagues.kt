@@ -120,6 +120,10 @@ object Leagues {
         id = "ligue1", name = "French Ligue 1", short = "LIGUE1",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/fra.1",
     )
+    val EREDIVISIE = League(
+        id = "eredivisie", name = "Dutch Eredivisie", short = "ERE",
+        kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/ned.1",
+    )
     val UCL = League(
         id = "ucl", name = "UEFA Champions League", short = "UCL",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.champions",
@@ -128,6 +132,11 @@ object Leagues {
         id = "uel", name = "UEFA Europa League", short = "UEL",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.europa",
     )
+    val UECL = League(
+        id = "uecl", name = "UEFA Conference League", short = "UECL",
+        kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.europa.conf",
+    )
+
 
     /** FBS only: `groups=80` narrows ESPN's 750-team college football feed. */
     val CFB = League(
