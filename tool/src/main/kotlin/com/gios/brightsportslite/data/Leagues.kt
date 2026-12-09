@@ -154,7 +154,7 @@ object Leagues {
 
     val all: List<League> = listOf(
         MLB, NFL, NBA, NHL, MLS,
-        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1, UCL, UEL,
+        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL
         CFB, FCS,
         WNBA, NWSL, PWHL, WPBL,
         AAA, AA, HIGH_A, SINGLE_A,
@@ -163,7 +163,7 @@ object Leagues {
     /** Grouping used by the team picker, in the order it renders. */
     val sections: List<Pair<String, List<League>>> = listOf(
         "Major" to listOf(MLB, NFL, NBA, NHL, MLS),
-        "Soccer" to listOf(EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1, UCL, UEL),
+        "Soccer" to listOf(EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL),
         "College football" to listOf(CFB, FCS),
         "Women's" to listOf(WNBA, NWSL, PWHL, WPBL),
         "Minor league baseball" to listOf(AAA, AA, HIGH_A, SINGLE_A),
