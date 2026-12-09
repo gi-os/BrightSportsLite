@@ -120,6 +120,10 @@ object Leagues {
         id = "ligue1", name = "French Ligue 1", short = "LIGUE1",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/fra.1",
     )
+    val EREDIVISIE = League(
+        id = "eredivisie", name = "Dutch Eredivisie", short = "ERE",
+        kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/ned.1",
+    )
     val UCL = League(
         id = "ucl", name = "UEFA Champions League", short = "UCL",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.champions",
@@ -128,6 +132,11 @@ object Leagues {
         id = "uel", name = "UEFA Europa League", short = "UEL",
         kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.europa",
     )
+    val UECL = League(
+        id = "uecl", name = "UEFA Conference League", short = "UECL",
+        kind = SportKind.SOCCER, provider = Provider.ESPN, espnPath = "soccer/uefa.europa.conf",
+    )
+
 
     /** FBS only: `groups=80` narrows ESPN's 750-team college football feed. */
     val CFB = League(
@@ -145,7 +154,7 @@ object Leagues {
 
     val all: List<League> = listOf(
         MLB, NFL, NBA, NHL, MLS,
-        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1, UCL, UEL,
+        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL,
         CFB, FCS,
         WNBA, NWSL, PWHL, WPBL,
         AAA, AA, HIGH_A, SINGLE_A,
@@ -154,7 +163,7 @@ object Leagues {
     /** Grouping used by the team picker, in the order it renders. */
     val sections: List<Pair<String, List<League>>> = listOf(
         "Major" to listOf(MLB, NFL, NBA, NHL, MLS),
-        "Soccer" to listOf(EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1, UCL, UEL),
+        "Soccer" to listOf(EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL),
         "College football" to listOf(CFB, FCS),
         "Women's" to listOf(WNBA, NWSL, PWHL, WPBL),
         "Minor league baseball" to listOf(AAA, AA, HIGH_A, SINGLE_A),
