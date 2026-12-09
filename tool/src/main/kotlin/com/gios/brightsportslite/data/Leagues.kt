@@ -154,7 +154,7 @@ object Leagues {
 
     val all: List<League> = listOf(
         MLB, NFL, NBA, NHL, MLS,
-        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL
+        EPL, LALIGA, BUNDESLIGA, SERIE_A, LIGUE_1,EREDIVISIE, UCL, UEL, UECL,
         CFB, FCS,
         WNBA, NWSL, PWHL, WPBL,
         AAA, AA, HIGH_A, SINGLE_A,
